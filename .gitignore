@@ -1,0 +1,9 @@
+.quarto
+.vscode
+build
+*.log
+*.aux
+*.out
+*.toc
+*.gz
+/test_files

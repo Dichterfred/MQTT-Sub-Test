@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "test.html",
+    "href": "test.html",
+    "title": "C++ Einführung",
+    "section": "",
+    "text": "In diesem Kurs werden wir die Grundlagen der Informatik mit der Programmiersprache C++ erlernen. Wir werden uns mit den grundlegenden Konzepten der Informatik beschäftigen und diese anhand von praktischen Beispielen in C++ umsetzen.\n\n\nsrc/hello.cpp\n\n#include &lt;iostream&gt;\n\nusing namespace std;\n\n \nint main(int argc, char const *argv[])\n{\n    cout &lt;&lt; \"Helo World\"   &lt;&lt; endl;\n    return 0;\n}"
+  },
+  {
+    "objectID": "test.html#einführung",
+    "href": "test.html#einführung",
+    "title": "C++ Einführung",
+    "section": "",
+    "text": "In diesem Kurs werden wir die Grundlagen der Informatik mit der Programmiersprache C++ erlernen. Wir werden uns mit den grundlegenden Konzepten der Informatik beschäftigen und diese anhand von praktischen Beispielen in C++ umsetzen.\n\n\nsrc/hello.cpp\n\n#include &lt;iostream&gt;\n\nusing namespace std;\n\n \nint main(int argc, char const *argv[])\n{\n    cout &lt;&lt; \"Helo World\"   &lt;&lt; endl;\n    return 0;\n}"
+  },
+  {
+    "objectID": "week_1/day_1.html",
+    "href": "week_1/day_1.html",
+    "title": "",
+    "section": "",
+    "text": "Code"
+  },
+  {
+    "objectID": "week_1/day_1.html#was-ist-informatik",
+    "href": "week_1/day_1.html#was-ist-informatik",
+    "title": "",
+    "section": "1.1 Was ist Informatik?",
+    "text": "1.1 Was ist Informatik?\nInformatik ist eine Wissenschaft mit vieles Facetten. Sie beschäftigt sihc mit der Verarbeitung von Informationen, der Automatisierung von Prozessen und der Entwicklung von Software und Hardware. Informatik ist eine interdisziplinäre Wissenschaft, die sich mit vielen anderen Disziplinen überschneidet, wie z.B. Mathematik und Physik."
+  },
+  {
+    "objectID": "week_1/day_1.html#der-computer",
+    "href": "week_1/day_1.html#der-computer",
+    "title": "",
+    "section": "1.2 Der Computer",
+    "text": "1.2 Der Computer\nComputing (Englisch: Datenverarbeitung) kommt von dem Lateinischen wort computare, was so viel wie berechnen oder herausfinden bedeutet. IM grunde ist ein Computer also ein Gerät, welches eine Aufgabe mkthilfe eines Gerätes erfüllt. Ich denke, du wirst dir etwas unter einem Computer vorstellen können, du sitzt ja wahrscheinlich vor einem, um diesen Kurs zu verfolgen. Computer ist also nur der oberbegriff für alle Geräte welche Aufgaben erfülllen"
+  }
+]

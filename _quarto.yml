@@ -1,0 +1,33 @@
+project:
+  type: website  # oder: book, default
+
+website:
+  title: "C++ mit Quarto"
+  navbar:
+    left:
+      - text: "Week 1"
+        menu:
+          - href: test.qmd
+            text: "Day 1 – Einführung"
+          - href: week_1/day_1.qmd
+            text: "Day 2 – Variablen"
+      - text: "Week 2"
+        menu:
+          - href: week2/day1.qmd
+            text: "Day 1 – Schleifen"
+          - href: week2/day2.qmd
+            text: "Day 2 – Funktionen"
+
+
+
+format:
+  html:
+    code-copy: true
+    code-overflow: wrap
+    code-tools: true
+    toc: true
+    number-sections: true
+
+highlight-style:
+  light: github
+  dark: dracula

@@ -1,0 +1,13 @@
+# Einführung
+## Was ist Informatik?
+
+Informatik ist eine Wissenschaft mit vieles Facetten. Sie beschäftigt sihc mit der Verarbeitung von Informationen, der Automatisierung von Prozessen und der Entwicklung von Software und Hardware. Informatik ist eine interdisziplinäre Wissenschaft, die sich mit vielen anderen Disziplinen überschneidet, wie z.B. Mathematik und Physik. 
+
+
+---
+
+## Der Computer
+
+**Computing** (Englisch: Datenverarbeitung) kommt von dem Lateinischen wort computare, was so viel wie berechnen oder herausfinden bedeutet. IM grunde ist ein Computer also ein Gerät, welches eine Aufgabe mkthilfe eines Gerätes erfüllt. 
+Ich denke, du wirst dir etwas unter einem Computer vorstellen können, du sitzt ja wahrscheinlich vor einem, um diesen Kurs zu verfolgen. 
+Computer ist also nur der oberbegriff für alle Geräte welche Aufgaben erfülllen

@@ -1,0 +1,28 @@
+---
+title: "C++ Einführung"
+author: "Dein Name"
+date: today
+format:
+  html:
+    code-copy: true
+    code-overflow: wrap
+    code-tools: true
+    toc: true
+    toc-depth: 3
+    number-sections: true
+highlight-style:
+  light: github
+  dark: dracula
+---
+# Einführung in die Informatik mit C++
+
+
+## Einführung
+
+
+In diesem Kurs werden wir die Grundlagen der Informatik mit der Programmiersprache C++ erlernen. Wir werden uns mit den grundlegenden Konzepten der Informatik beschäftigen und diese anhand von praktischen Beispielen in C++ umsetzen.
+
+```{.cpp filename="src/hello.cpp" code-line-numbers="true"}
+{{< include src/hello.cpp >}}
+
+```
